@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="avenote_splash_bg">#F6F8FA</color>
+    <color name="avenote_primary">#3E5F8A</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

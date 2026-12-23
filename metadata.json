@@ -1,0 +1,6 @@
+{
+  "name": "Avenote",
+  "description": "Aplikasi menulis cerita offline dengan editor bold/italic, autosave, manajemen proyek, catatan, karakter, dan backup JSON/TXT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

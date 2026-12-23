@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Avenote</string>
+    <string name="splash_tagline">Ruang menulis fokus &amp; rapi</string>
+    <string name="nav_projects">Proyek</string>
+    <string name="nav_notes">Catatan</string>
+    <string name="nav_characters">Karakter</string>
+    <string name="nav_settings">Pengaturan</string>
+</resources>
